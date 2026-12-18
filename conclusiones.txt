@@ -2,22 +2,10 @@ CONCLUSIONES Y HALLAZGOS - EJERCICIO 1 (E2E SAUCEDEMO)
 ======================================================
 
 HERRAMIENTA
-Playwright Test (TypeScript), con esperas automaticas (sin sleeps fijos).
+Playwright Test (TypeScript), con esperas automaticas 
 
 FLUJO CUBIERTO
 Login (standard_user) -> agregar Sauce Labs Backpack y Bike Light -> validar badge = 2 ->
 ver carrito (2 items) -> checkout con datos del comprador -> resumen -> Finish ->
 confirmacion "THANK YOU FOR YOUR ORDER".
 
-HALLAZGOS
-- Los selectores usan atributos data-test, mas estables que clases CSS o texto.
-- El texto de confirmacion en el DOM es "Thank you for your order!"; la pagina lo muestra en
-  mayusculas por CSS (text-transform). Por eso la validacion no distingue mayusculas.
-- Evidencia generada: screenshot de la confirmacion, video/trace en fallos, reporte HTML.
-
-RESULTADOS DE LA EJECUCION
-(Completar con el resultado real de "npm test".)
-
-MEJORAS POSIBLES
-Page Objects, datos parametrizados, ejecucion en CI (GitHub Actions), pruebas negativas
-(login invalido, formulario incompleto).
