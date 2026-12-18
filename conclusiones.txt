@@ -1,4 +1,4 @@
-CONCLUSIONES Y HALLAZGOS - EJERCICIO 1 (E2E SAUCEDEMO)
+ EJERCICIO 1 (E2E SAUCEDEMO)
 ======================================================
 
 HERRAMIENTA
