@@ -49,7 +49,6 @@ test.describe('SauceDemo - flujo E2E de compra', () => {
     await test.step('Finalizar la compra y validar confirmación', async () => {
       await page.locator('[data-test="finish"]').click();
       await expect(page).toHaveURL(/checkout-complete\.html/);
-      // El texto en el DOM es "Thank you for your order!"; la UI lo muestra en mayúsculas por CSS.
       await expect(page.locator('[data-test="complete-header"]')).toHaveText(/thank you for your order/i);
       await page.screenshot({ path: 'test-results/confirmacion-compra.png', fullPage: true });
     });
