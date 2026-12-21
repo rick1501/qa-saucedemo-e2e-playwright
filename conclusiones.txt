@@ -11,12 +11,4 @@ Casos y lo que devuelve la API:
 4. Login con password incorrecto: 200 con errorMessage "Wrong password."
 5. (extra) Login con usuario que no existe: errorMessage "User does not exist."
 
-Hallazgos:
-- Responde 200 incluso cuando hay error; el error viene en el cuerpo. Seria mejor
-  usar 409 para repetido y 401 para credenciales malas.
-- El password solo esta en base64, eso no es cifrado.
-- Los mensajes distintos para "no existe" y "password incorrecto" permiten saber
-  si un usuario esta registrado.
 
-Resultado de mi ejecucion:
-[pegar aqui lo que salio al correr mvn clean test]
